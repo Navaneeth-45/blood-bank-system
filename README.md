@@ -147,7 +147,7 @@ App URL: `http://localhost:4200`
 
 ---
 
-## 👨‍💻 **Developed By - Nikil Valusa**
+## 👨‍💻 **Developed By - Navaneeth Rajarapu**
 ### 🏆 **Tech Stack Expertise**
 ✅ Java | Spring Boot | REST APIs  
 ✅ Angular | TypeScript | CSS  
